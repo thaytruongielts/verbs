@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verb Tense Adventures!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="presentation-container">
+        <h1>Time Travelers of Grammar! 🚀</h1>
+        <p>Click the arrows to go on a verb tense adventure!</p>
+
+        <div class="slideshow-container">
+            <div class="mySlides fade">
+                <h2>Present Simple Tense</h2>
+                <p>This is for things that happen **regularly** or are **habits**. Look for clues like: **usually, always, often, Sundays, Mondays**.</p>
+                <p class="example">I **usually** skip ropes with my classmates.</p>
+            </div>
+
+            <div class="mySlides fade">
+                <h2>Present Continuous Tense</h2>
+                <p>This is for things happening **right now!** Look for clues like: **now, at the moment, Look!, Watch out!**</p>
+                <p class="example">He **is doing** judo **now**.</p>
+            </div>
+
+            <div class="mySlides fade">
+                <h2>Future Tense</h2>
+                <p>This is for things that will happen in the **future**. Look for clues like: **will, next Monday, next year**.</p>
+                <p class="example">Mai **will take** a test **next Monday**.</p>
+            </div>
+
+            <div class="mySlides fade">
+                <h2>The Secret Box Challenge! 🎁</h2>
+                <p>Click the box to start the game. Click the correct words for each task!</p>
+                <div id="secret-box" class="secret-box">
+                    <p>Click me!</p>
+                </div>
+                <div id="flying-words-container"></div>
+                <div id="game-prompt"></div>
+                <audio id="ding-sound" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" preload="auto"></audio>
+                <audio id="buzz-sound" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" preload="auto"></audio>
+            </div>
+
+            <div class="mySlides fade">
+                <h2>Congratulations! 🎉</h2>
+                <p>You are now a Verb Tense Master!</p>
+            </div>
+
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
